@@ -1,0 +1,13 @@
+{
+  "name": "controldeck-scan-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Intentionally vulnerable dependency fixture for ControlDeck dependency-audit end-to-end testing. Pins known-CVE versions.",
+  "dependencies": {
+    "lodash": "4.17.4",
+    "minimist": "1.2.0",
+    "axios": "0.21.0",
+    "node-fetch": "2.6.0",
+    "ejs": "2.7.4"
+  }
+}
